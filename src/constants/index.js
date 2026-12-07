@@ -279,7 +279,7 @@ export const skills = [
   {
     name: "Writing",
     username: "Formal and Technical",
-    body: "I've written a thesis, but can write more basic things such as meeting notes or documentation.",
+    body: "I can write less or more complex documents, such as meeting notes or documentation.",
     img: "/portfolio/assets/logos/writing.svg",
   },
   {
